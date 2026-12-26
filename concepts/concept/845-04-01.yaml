@@ -2,6 +2,7 @@
 data:
   identifier: 845-04-01
   localized_concepts:
+    eng: 47be924c-4932-5791-bb89-0489d0baae92
     kor: d52b3bac-52a2-50b8-ae75-69745c395248
   domains:
   - concept_id: area-845
@@ -11,11 +12,11 @@ data:
     source: urn:iec:std:iec:60050
     ref_type: domain
 related:
-- content: section-845-04
+- content: {eng: section-845-04}
   type: broader
   ref:
     source: IEV
     id: section-845-04
 status: valid
 schema_version: '3'
-id: 845-04-01
+id: 59cfeaa0-bba9-5c85-b7c6-9426c1d7bc03
